@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Ignorar carpetas de checkpoints de Jupyter Notebooks
+**/.ipynb_checkpoints/
