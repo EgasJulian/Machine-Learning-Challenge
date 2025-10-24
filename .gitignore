@@ -1,8 +1,26 @@
+# Python
 venv/
 .venv/
 __pycache__/
 *.pyc
+*.pyo
 .env
+*.egg-info/
+dist/
+build/
 
-# Ignorar carpetas de checkpoints de Jupyter Notebooks
+# Jupyter Notebooks
 **/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+
+# Datos grandes (opcional - descomentar si datasets son muy pesados)
+# data/*.csv
+# data/*.parquet
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
